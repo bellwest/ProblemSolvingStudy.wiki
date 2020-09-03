@@ -4,6 +4,7 @@
 
 | date  | problem  | code | notes | review |
 |---|---|---|---|---|
+| 3/Sep  | [Round A 2020 - Workout](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f5b#problem)   |[3_Workout_binary.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/3_Workout_binary.cpp) | incomplete  |   |
 | 2/Sep  | [Round A 2020 - Plates](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7)   |[2_Plates_dp.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/2_Plates_dp.cpp) | [DP](), [Knapsack]()  |   |
 | 1/Sep  | [Round A 2020 - Plates](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7)   |[2_Plates_bf.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/2_Plates_bf.cpp) | [brute force](), [recursion]() |   |
 | 31/Aug | [Round A 2020 - Allocation](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f56) | [1_Allocation.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/1_Allocation.cpp) | [count sort](), [greedy algorithm]() | ✓ |
@@ -31,6 +32,22 @@
 ##### Linked list
 ##### Dynamic array
 ##### Map
+##### Priority Queue
+```cpp
+#include <queue>
+...
+int main() {
+    std::priority_queue<int> q;
+    for (int n : {1,8,5,6,3,4,0,9,7,2}) q.push(n);
+    print_queue(q);
+...
+```
+output
+```
+9 8 7 6 5 4 3 2 1 0 
+```
+lookup for largest(by default) element : O(1)
+insertion / extraction : O(log(n))
 
 ## Algorithmic Problem Solving Strategies
 ### Book1
