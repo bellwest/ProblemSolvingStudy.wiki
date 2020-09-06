@@ -4,6 +4,7 @@
 
 | date  | problem  | code | notes | review |
 |---|---|---|---|---|
+| 6/Sep  | [Round A 2020 - Workout](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f5b#problem) |[3_Workout_bs.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/3_Workout_bs.cpp) | [binary search index]() |   |
 | 3/Sep  | [Round A 2020 - Workout](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f5b#problem)   |[3_Workout_binary.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/3_Workout_binary.cpp) | incomplete  |   |
 | 2/Sep  | [Round A 2020 - Plates](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7)   |[2_Plates_dp.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/2_Plates_dp.cpp) | [DP](), [Knapsack]()  |   |
 | 1/Sep  | [Round A 2020 - Plates](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7)   |[2_Plates_bf.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/2_Plates_bf.cpp) | [brute force](), [recursion]() |   |
@@ -78,6 +79,23 @@ insertion / extraction : O(log(n))
     }
 ```
 - how to binary search
+1. lo = mid + 1 / hi = mid
+2. while (lo < hi)
+3. update mid right before next iteration
+```cpp
+    while (lo < hi) {
+        k_sum = 0;
+        for (int i=0; i<N-1; i++) {
+            k_sum += ((d_arr[i] / d_opt) + (d_arr[i] % d_opt == 0 ? 0 : 1) - 1);
+        }
+        if (k_sum > K) {
+            lo = d_opt + 1;
+        } else {
+            hi = d_opt;
+        }
+        d_opt = (lo + hi) / 2;
+    }
+```
 - how to adjust index properly
 ```cpp
     int search(vector<int>& nums, int target) {
