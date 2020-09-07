@@ -4,6 +4,7 @@
 
 | date  | problem  | code | notes | review |
 |---|---|---|---|---|
+| 7/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) |[](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A) | [trie](), [prefix](), [hashmap](), [string]() |   |
 | 6/Sep  | [Round A 2020 - Workout](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f5b#problem) |[3_Workout_bs.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/3_Workout_bs.cpp) | [binary search index]() |   |
 | 3/Sep  | [Round A 2020 - Workout](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3f5b#problem)   |[3_Workout_binary.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/3_Workout_binary.cpp) | incomplete  |   |
 | 2/Sep  | [Round A 2020 - Plates](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7)   |[2_Plates_dp.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/2_Plates_dp.cpp) | [DP](), [Knapsack]()  |   |
