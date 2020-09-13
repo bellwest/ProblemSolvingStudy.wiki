@@ -4,6 +4,7 @@
 
 | date  | problem  | code | notes | review |
 |---|---|---|---|---|
+| 13/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) | [4_Bundling_trie.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/4_Bundling_trie.cpp) | [assignment and function call, reference](), [trie memory optimization]() | Code this again from scratch later |
 | 10/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) |  |  | skimmed through top submissions  |
 | 9/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) |[4_Bundling_trie_mle.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/4_Bundling_trie_mle.cpp) | [trie]() | memory limit exceeded  |
 | 7/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) | | [prefix](), [hashmap](), [string]() |   |
