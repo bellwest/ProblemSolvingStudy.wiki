@@ -4,6 +4,7 @@
 
 | date  | problem  | code | notes | review |
 |---|---|---|---|---|
+| 17/Sep  | Round B 2020 - Wandering Robot  | [WanderingRobot.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_B/4_WanderingRobot/WanderingRobot.cpp) | floating point accuracy, exception handling |  |
 | 16/Sep  | Round B 2020 - Wandering Robot  | []() | large number handling, probability | read analysis section |
 | 14/Sep  | Round B 2020 - Bike Tour, Bus Routes, Robot Path Decoding  | [RobotPathDecoding.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_B/3_RobotPathDecoding/RobotPathDecoding.cpp) | numeric overflow, problem spec misunderstanding, empty stack RTE | 3 probs in 2H.. good |
 | 13/Sep  | [Round A 2020 - Bundling](https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d3ff3#analysis) | [4_Bundling_trie.cpp](https://github.com/bellwest/ProblemSolvingStudy/blob/master/KickStart/2020/Round_A/4_Bundling_trie.cpp) | [assignment and function call, reference](), [trie memory optimization]() | Code this again from scratch later |
